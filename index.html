@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mivex Tech - Digital Solutions</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Config -->
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                50: '#f0f9ff',
+                100: '#e0f2fe',
+                200: '#bae6fd',
+                300: '#7dd3fc',
+                400: '#38bdf8',
+                500: '#0ea5e9',
+                600: '#023683', // Jeroid blue
+                700: '#0052CC',
+                800: '#003d99',
+                900: '#002966',
+              }
+            },
+            fontFamily: {
+              'tech': ['Bricolage Grotesque', 'sans-serif'], // Primary font'],
+            }
+          }
+        }
+      }
+    </script>
+    
+    <!-- Google Fonts - Space Grotesk (Jeroid font) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #0066FF;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #0052CC;
+      }
+      
+      .dark ::-webkit-scrollbar-track {
+        background: #1a1a1a;
+      }
+      .dark ::-webkit-scrollbar-thumb {
+        background: #0066FF;
+      }
+      .dark ::-webkit-scrollbar-thumb:hover {
+        background: #0052CC;
+      }
+      
+     
+      /* Prevent horizontal scroll */
+      body {
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+      }
+      
+       /* Smooth scrolling */
+      html {
+        scroll-behavior: smooth;
+        font-family: 'Bricolage Grotesque', sans-serif;
+      }
+      /* Ensure full width */
+      #root {
+        width: 100%;
+        min-height: 100vh;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-B78JK4tc.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DIIpdz9B.css">
+  </head>
+  <body class="h-full font-tech">
+    <div id="root" class="h-full"></div>
+  </body>
+</html>
